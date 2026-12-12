@@ -1,7 +1,5 @@
 
-# SindhiEduAgent
 # سنڌي تعليم ايجنٽ | SindhiEduAgent
-
 <p align="center">
   <img src="assets/cover.png" alt="SindhiEduAgent Cover" width="700">
 </p>
