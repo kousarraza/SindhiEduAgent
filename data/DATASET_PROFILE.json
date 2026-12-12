@@ -1,0 +1,30 @@
+{
+  "total_rows": 211,
+  "columns": [
+    "id",
+    "category",
+    "grade_level",
+    "topic",
+    "title",
+    "content_sindhi",
+    "content_english",
+    "question_sindhi",
+    "answer_sindhi",
+    "answer_english",
+    "keywords",
+    "source_type",
+    "source_url",
+    "review_status"
+  ],
+  "category_counts": {
+    "general_knowledge": 51,
+    "mathematics": 50,
+    "vocabulary": 50,
+    "alphabet": 30,
+    "grammar": 30
+  },
+  "review_status_counts": {
+    "draft_needs_Sindhi_teacher_review": 211
+  },
+  "missing_source_url": 205
+}
