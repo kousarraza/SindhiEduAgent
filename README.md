@@ -126,14 +126,24 @@ The application will normally be available at:
 
 ## Deployment
 
+### Live Application
+
+Access SindhiEduAgent here:
+
+**[Open SindhiEduAgent](https://sindhieduagent.streamlit.app/)**
+
+### Deploy Your Own Instance
+
 The application can be deployed using [Streamlit Community Cloud](https://share.streamlit.io/).
 
-1. Upload the project to a GitHub repository.
+1. Fork or upload the project to a GitHub repository.
 2. Visit [Streamlit Community Cloud](https://share.streamlit.io/).
 3. Connect your GitHub account.
-4. Select the `SindhiEduAgent` repository.
+4. Select your `SindhiEduAgent` repository.
 5. Set the main application file to `app.py`.
-6. Deploy the application.
+6. Click **Deploy**.
+
+
 
 No API key is required for the current implementation.
 
