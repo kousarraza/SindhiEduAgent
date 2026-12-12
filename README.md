@@ -1,5 +1,15 @@
 
 # SindhiEduAgent
+# سنڌي تعليم ايجنٽ | SindhiEduAgent
+
+<p align="center">
+  <img src="assets/cover.png" alt="SindhiEduAgent Cover" width="700">
+</p>
+
+<p align="center">
+  A human-centered learning assistant for students and teachers in Sindh, Pakistan.
+</p>
+
 
 ### A Human-Centered AI Teaching Assistant for Sindhi Primary Education
 
